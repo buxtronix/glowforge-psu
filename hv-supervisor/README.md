@@ -6,9 +6,8 @@ daughterboard. This is shown in
 
 <img src="../images/gf-psu-top.jpg" width="320"/>
 
-The SOT23-5 chips are likely opamps or comparators, possibly LMC7101 or TLV7211. This is
-based upon their likely function and likely pinouts. The markings don't show up on
-any known database.
+The SOT23-5 chips are TLV271 opamps ([datasheet[(https://www.onsemi.com/pdf/datasheet/tlv271-d.pdf)). The
+"ADG" marking prefix confirms this.
 
 The main chip, an [LT6599ATD](https://www.st.com/resource/en/datasheet/l6599.pdf)
 is a fairly common switchmode controller. A detailed
