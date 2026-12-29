@@ -6,7 +6,7 @@ daughterboard. This is shown in
 
 <img src="../images/gf-psu-top.jpg" width="320"/>
 
-The SOT23-5 chips are TLV271 opamps ([datasheet[(https://www.onsemi.com/pdf/datasheet/tlv271-d.pdf)). The
+The SOT23-5 chips are TLV271 opamps ([datasheet](https://www.onsemi.com/pdf/datasheet/tlv271-d.pdf)). The
 "ADG" marking prefix confirms this.
 
 The main chip, an [LT6599ATD](https://www.st.com/resource/en/datasheet/l6599.pdf)
